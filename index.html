@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkusz 2</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    display: flex;
+    width: 800px;          
+    height: 600px;         
+    border: 2px solid black;
+    margin: 20px auto;
+}
+
+
+.sidebar {
+    width: 200px;           
+    border-right: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.header {
+    height: 80px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.nav {
+    height: 80px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.main {
+    height: 260px;  
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.footer {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        Blok boczny
+    </aside>
+
+    <div class="right-column">
+
+        <header class="header">
+            Blok nagłówkowy
+            <a href="https://zophex.github.io/Strona/">
+                <h4>Powrót</h4>
+            </a>
+        </header>
+
+        <nav class="nav">
+            Blok nawigacyjny
+        </nav>
+
+        <main class="main">
+            Blok główny
+        </main>
+
+        <footer class="footer">
+            Blok stopki
+        </footer>
+
+    </div>
+
+</div>
+
+</body>
+</html>
